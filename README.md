@@ -442,8 +442,36 @@ npx aidd backend-api
 
 Skills are reusable agent workflows that extend AIDD with specialized capabilities. Invoke them by name in any AI coding assistant.
 
+- **[/aidd-agent-orchestrator](ai/skills/aidd-agent-orchestrator/SKILL.md)** — Coordinates specialized agents for software development tasks. Use when routing requests to the right agent or coordinating multi-domain tasks.
+- **[/aidd-autodux](ai/skills/aidd-autodux/SKILL.md)** — Create and transpile Autodux Redux state management dux objects. Use when building Redux state management, defining reducers, action creators, or selectors.
 - **[/aidd-churn](ai/skills/aidd-churn/README.md)** — Hotspot analysis: run `npx aidd churn`, interpret the ranked results, and recommend specific files to review or refactor with concrete strategies. Use before a PR review, before splitting a large diff, or when asked to identify the highest-risk code in a codebase.
+- **[/aidd-ecs](ai/skills/aidd-ecs/SKILL.md)** — Enforces @adobe/data/ecs best practices. Use when working with ECS components, resources, transactions, actions, systems, or services.
+- **[/aidd-error-causes](ai/skills/aidd-error-causes/SKILL.md)** — Structured error handling with the error-causes library. Use when throwing errors, catching errors, defining error types, or implementing error routing.
 - **[/aidd-fix](ai/skills/aidd-fix/README.md)** — Fix a bug or implement review feedback following the AIDD fix process. Use when a bug has been reported, a failing test needs investigation, or a code review has returned feedback that requires a code change.
+- **[/aidd-functional-requirements](ai/skills/aidd-functional-requirements/SKILL.md)** — Write functional requirements for a user story. Use when drafting requirements, specifying user stories, or when the user asks for functional specs.
+- **[/aidd-javascript](ai/skills/aidd-javascript/SKILL.md)** — JavaScript and TypeScript best practices and guidance. Use when writing, reviewing, or refactoring JavaScript or TypeScript code.
+- **[/aidd-javascript-io-effects](ai/skills/aidd-javascript-io-effects/SKILL.md)** — Isolate network I/O and side effects using the saga pattern with call and put. Use when making network requests, invoking side effects, or implementing Redux sagas.
+- **[/aidd-jwt-security](ai/skills/aidd-jwt-security/SKILL.md)** — JWT security review patterns. Use when reviewing or implementing authentication code, token handling, or session management.
+- **[/aidd-layout](ai/skills/aidd-layout/SKILL.md)** — Enforces UI component layout and composition patterns. Use when designing layouts, spacing, gaps, or component hierarchy.
+- **[/aidd-lit](ai/skills/aidd-lit/SKILL.md)** — Enforces Lit element authoring best practices. Use when creating Lit elements, binding elements, presentations, or reactive binding patterns.
+- **[/aidd-log](ai/skills/aidd-log/SKILL.md)** — Document completed epics in a structured changelog with emoji categorization. Use after completing a significant feature or epic.
+- **[/aidd-namespace](ai/skills/aidd-namespace/README.md)** — Ensures types and related functions are authored in a modular, discoverable, tree-shakeable pattern. Use when creating types, refactoring type folders, or defining schemas.
+- **[/aidd-observe](ai/skills/aidd-observe/SKILL.md)** — Enforces Observe pattern best practices from @adobe/data/observe. Use when working with observables, reactive data flow, or service Observe properties.
+- **[/aidd-please](ai/skills/aidd-please/SKILL.md)** — General AI assistant for software development projects. Use for general assistance, logging, committing, and proofing tasks.
+- **[/aidd-product-manager](ai/skills/aidd-product-manager/SKILL.md)** — Plan features, user stories, user journeys, and conduct product discovery. Use when building specifications, journey maps, story maps, or personas.
+- **[/aidd-react](ai/skills/aidd-react/SKILL.md)** — Enforces React component authoring best practices. Use when creating React components, binding components, or working with React UI patterns.
+- **[/aidd-redux-example](ai/skills/aidd-redux-example/SKILL.md)** — Autodux usage example showing a Todo App implementation in SudoLang. Use as reference when building Redux state management with the Autodux pattern.
+- **[/aidd-review](ai/skills/aidd-review/SKILL.md)** — Conduct thorough code reviews focusing on quality, security, test coverage, and adherence to project standards. Use when reviewing code, pull requests, or completed epics.
+- **[/aidd-service](ai/skills/aidd-service/SKILL.md)** — Enforces asynchronous data service authoring best practices. Use when creating front-end or back-end services, service interfaces, or data flow patterns.
+- **[/aidd-stack](ai/skills/aidd-stack/SKILL.md)** — Tech stack guidance for NextJS + React/Redux + Shadcn UI features. Use when implementing full stack features or choosing architecture patterns.
+- **[/aidd-structure](ai/skills/aidd-structure/SKILL.md)** — Enforces source code structuring and interdependency best practices. Use when creating folders, moving files, adding imports, or planning module architecture.
+- **[/aidd-sudolang-syntax](ai/skills/aidd-sudolang-syntax/SKILL.md)** — Quick cheat sheet for SudoLang syntax. Use when writing or reading SudoLang pseudocode, interfaces, constraints, or function definitions.
+- **[/aidd-task-creator](ai/skills/aidd-task-creator/SKILL.md)** — Systematic task and epic planning and execution. Use when planning an epic, breaking down work, or executing a task plan.
+- **[/aidd-tdd](ai/skills/aidd-tdd/SKILL.md)** — Systematic test-driven development with proper test isolation. Use when implementing code changes, writing tests, or when TDD process guidance is needed.
+- **[/aidd-timing-safe-compare](ai/skills/aidd-timing-safe-compare/SKILL.md)** — Security rule for timing-safe secret comparison using SHA3-256 hashing. Use when reviewing or implementing secret comparisons, token validation, or API key checks.
+- **[/aidd-timing-safe-vulnerabilities](ai/skills/aidd-timing-safe-vulnerabilities/SKILL.md)** — Vulnerability reports for timing-safe compare functions. Use as reference when reviewing secret comparisons or HMAC verification code.
+- **[/aidd-ui](ai/skills/aidd-ui/SKILL.md)** — Design beautiful and friendly user interfaces and experiences. Use when building UI components, styling, animations, accessibility, or responsive design.
+- **[/aidd-user-testing](ai/skills/aidd-user-testing/SKILL.md)** — Generate human and AI agent test scripts from user journey specifications. Use when creating user test scripts or validating user journeys.
 
 ## 📁 AI System Structure
 
